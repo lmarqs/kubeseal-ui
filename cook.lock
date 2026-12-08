@@ -1,0 +1,11 @@
+# Written by the-cook; do not edit by hand.
+version: 1
+recipes:
+  - name: "io.github.lmarqs.cookbook:git#worktrees"
+    source: "io.github.lmarqs.cookbook:git:13.0.0#worktrees"
+    sha256: "f7423fc4a23e095201def4311c844448e8038c33a269028eff185c9a19d86130"
+    arguments: {}
+    owns:
+      sections:
+        - file: ".gitignore"
+          id: "io.github.lmarqs.cookbook:git#worktrees/worktrees"
