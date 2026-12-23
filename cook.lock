@@ -9,3 +9,17 @@ recipes:
       sections:
         - file: ".gitignore"
           id: "io.github.lmarqs.cookbook:git#worktrees/worktrees"
+  - name: "io.github.lmarqs.cookbook:orca#worktrees"
+    source: "io.github.lmarqs.cookbook:orca:16.0.0#worktrees"
+    sha256: "1dbc2d7a29c13ccead993f7596b1fa984ad15331d0d470a0b48909205a61b283"
+    arguments:
+      "worktree-setup": [".worktrees/setup"]
+      "worktree-teardown": [".worktrees/teardown"]
+    owns:
+      keys:
+        - file: "orca.yaml"
+          path: ["scripts","archive"]
+        - file: "orca.yaml"
+          path: ["scripts","setup"]
+        - file: "orca.yaml"
+          path: ["setupAgentStartupPolicy"]
